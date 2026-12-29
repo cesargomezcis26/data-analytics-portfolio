@@ -87,7 +87,7 @@ h3 { font-size: 1.05rem; margin-bottom: 0.75rem; color: var(--violet); }
 /* ---------- Hero ---------- */
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  grid-template-columns: auto minmax(0, 1fr);
   gap: 3rem;
   align-items: center;
   padding-top: 5rem;
@@ -98,7 +98,12 @@ h3 { font-size: 1.05rem; margin-bottom: 0.75rem; color: var(--violet); }
   letter-spacing: -0.02em;
   line-height: 1.12;
 }
-.lead { max-width: 34rem; margin: 1.5rem 0 0; font-size: 1.15rem; color: var(--muted); }
+.portrait {
+  width: clamp(8rem, 16vw, 12rem);
+  height: auto;
+  border-radius: 50%;
+  border: 2px solid var(--line);
+}
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 2rem 0 0; }
  
 .button {
@@ -212,6 +217,7 @@ h3 { font-size: 1.05rem; margin-bottom: 0.75rem; color: var(--violet); }
  
 /* ---------- Tablet and small screens ---------- */
 @media (max-width: 52rem) {
+  .portrait { justify-self: center; }
   .hero { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; padding-top: 3.5rem; padding-bottom: 3.5rem; }
 }
  
