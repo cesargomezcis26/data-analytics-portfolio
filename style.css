@@ -101,6 +101,9 @@ h3 { font-size: 1.05rem; margin-bottom: 0.75rem; color: var(--violet); }
 .portrait {
   width: clamp(8rem, 16vw, 12rem);
   height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 46%;
   border-radius: 50%;
   border: 2px solid var(--line);
 }
